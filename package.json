@@ -1,0 +1,15 @@
+{
+  "name": "dados-do-zero",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PWA para aprender Python e SQL do zero ao avançado",
+  "scripts": {
+    "validate": "node tools/validate.mjs",
+    "serve": "python3 -m http.server 8080",
+    "vendor": "sh tools/update-vendor.sh"
+  },
+  "devDependencies": {
+    "pyodide": "^314.0.8",
+    "sql.js": "^1.17.0"
+  }
+}
